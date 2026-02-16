@@ -111,7 +111,10 @@ Inspired by [@sindresorhus' awesome](https://github.com/sindresorhus/awesome)
 - [Kubernetes the Hard Way](https://github.com/kelseyhightower/kubernetes-the-hard-way) ![runx](media/runx_symbol.png)
 
 ### Blog Posts
+- [Kubernetes Events Explained: Types, kubectl Commands, and Observability Patterns](https://releaserun.com/kubernetes-events-explained-types-kubectl-commands-and-observability-patterns/) - Practical guide to Kubernetes event types, kubectl commands for inspecting them, and patterns for building event-driven observability.
+- [Kubernetes Operators Explained: What They Are, How They Work, and How to Build One](https://releaserun.com/kubernetes-operators-explained-what-they-are-how-they-work-and-how-to-build-one/) - End-to-end look at the operator pattern covering CRDs, reconciliation loops, and building a custom operator.
 - [Microservice Security Design Patterns for Kubernetes](https://blog.kellybrazil.com/2019/12/05/microservice-security-design-patterns-for-kubernetes-part-1/)
+- [What is eBPF? A Practical Guide for Kubernetes and DevOps Engineers](https://releaserun.com/what-is-ebpf-a-practical-guide-for-kubernetes-and-devops-engineers/) - Introduces eBPF concepts and how they apply to networking, security, and observability in Kubernetes environments.
 
 ### Books
 - [Kubernetes Up and Running](https://www.oreilly.com/library/view/kubernetes-up-and/9781492046523/)
