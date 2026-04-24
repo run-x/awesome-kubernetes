@@ -48,6 +48,7 @@ Inspired by [@sindresorhus' awesome](https://github.com/sindresorhus/awesome)
 - [Consul](https://www.hashicorp.com/products/consul/multi-platform-service-mesh) - Hashicorp's Multi-Platform Service Mesh
 
 ### Observability and Monitoring
+- [KubeStellar Console](https://github.com/kubestellar/console) ![cncf](media/cncf_symbol.png) - AI-powered multi-cluster Kubernetes dashboard with real-time observability, 20+ CNCF integrations (Argo, Prometheus, Grafana, Istio, Flux, Falco), and AI chat for cluster operations. Supports hybrid edge and cloud.
 - [Kubecost](https://www.kubecost.com/) - Kubecost provides real-time cost visibility and insights for teams using Kubernetes, helping you continuously reduce your cloud costs.
 - [Prometheus](https://prometheus.io/) ![cncf](media/cncf_symbol.png) - Powerful system metrics for Kubernetes.
 - [Grafana](https://grafana.com/) ![runx](media/runx_symbol.png) - Beautiful metrics dashboards.
