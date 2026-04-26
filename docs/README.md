@@ -56,6 +56,7 @@ Inspired by [@sindresorhus' awesome](https://github.com/sindresorhus/awesome)
 - [Jaeger](https://www.jaegertracing.io/) ![cncf](media/cncf_symbol.png) - Open source, end-to-end distributed tracing
 - [Fluentd](https://www.fluentd.org/) ![cncf](media/cncf_symbol.png) - Open source data collector for unified logging layer.
 - [Loki](https://github.com/grafana/loki) - Loki is a horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by Prometheus.
+- [KubeStellar Console](https://github.com/kubestellar/console) ![cncf](media/cncf_symbol.png) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and integrations with Argo, Kyverno, Istio, and 20+ CNCF projects.
 
 ### CI/CD
 - [Codefresh](https://codefresh.io/) - GitOps automation platform for Kubernetes apps.
