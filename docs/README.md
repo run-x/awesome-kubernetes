@@ -56,6 +56,8 @@ Inspired by [@sindresorhus' awesome](https://github.com/sindresorhus/awesome)
 - [Jaeger](https://www.jaegertracing.io/) ![cncf](media/cncf_symbol.png) - Open source, end-to-end distributed tracing
 - [Fluentd](https://www.fluentd.org/) ![cncf](media/cncf_symbol.png) - Open source data collector for unified logging layer.
 - [Loki](https://github.com/grafana/loki) - Loki is a horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by Prometheus.
+- [Middleware](https://middleware.io/) - Middleware is a full-stack observability platform that detects issues from infra, APM, RUM and resolves them using the AI SRE Agent.
+
 
 ### CI/CD
 - [Codefresh](https://codefresh.io/) - GitOps automation platform for Kubernetes apps.
