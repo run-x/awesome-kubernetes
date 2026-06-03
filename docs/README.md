@@ -36,6 +36,7 @@ Inspired by [@sindresorhus' awesome](https://github.com/sindresorhus/awesome)
 - [Telepresence](https://www.telepresence.io/) ![cncf](media/cncf_symbol.png) - Fast, local development for Kubernetes microservices
 - [Tilt](https://tilt.dev/) - A toolkit for fixing the pains of multi-service development. Tilt gives you smart rebuilds and live updates everywhere so that you can make progress.
 - [k9s](https://github.com/derailed/k9s) - CLI to manage your clusters
+- [K8Studio](https://k8studio.io) - Cross-platform desktop IDE for Kubernetes cluster management (macOS/Windows/Linux). Features CloudMaps™ cluster visualization, AI Copilot, multi-cluster management, RBAC management, Helm GUI, advanced log viewer, and air-gapped/offline support. Agent-free architecture.
 - [Lens](https://github.com/lensapp/lens) - GUI to manage your clusters
 
 ### Service Meshes
