@@ -96,6 +96,7 @@ Inspired by [@sindresorhus' awesome](https://github.com/sindresorhus/awesome)
 ### Workflows
 - [Argo Workflows](https://argoproj.github.io/workflows/) ![cncf](media/cncf_symbol.png) - Kubernetes-native workflow engine supporting DAG and step-based workflows.
 - [KubeFlow](https://www.kubeflow.org/) - Make deployments of machine learning (ML) workflows on Kubernetes simple, portable and scalable.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane for AI agents, deployed with Helm on your own Kubernetes cluster.
 
 ## Resources
 
